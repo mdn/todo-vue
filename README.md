@@ -1,5 +1,8 @@
 # todo-vue
 
+> [!IMPORTANT]
+> This repository was archived on Monday 30th November 2026. We no longer use this examples on MDN and will no longer be maintaining it.
+
 Sample todo app built with the Vue framework.
 For the accompanying documentation, see
 [Understanding client-side JavaScript frameworks: Vue tutorials](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks#vue_tutorials).
